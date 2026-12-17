@@ -1,7 +1,7 @@
 [project]
 name = "reduced-lead-ecg"
 version = "0.1.0"
-description = "Add your description here"
+description = "Heart disease detection from ECG: how much performance survives going from 12 leads to 1?"
 readme = "README.md"
 authors = [
     { name = "Subham Singh", email = "subham.official2901@gmail.com" }
